@@ -1,25 +1,37 @@
 ---
-title: "Open Research for Wildlife & Ecology: Hands-on Workshop"
-format: 
-  html:
-    css: style.css
-editor: visual
+title: "Dr yue Cheng"
+image: images/ProfilePic.png
+about:
+  template: trestles
+  links:
+    - text: Google Scholar
+      href: "https://scholar.google.com/citations?user=H0eV7D0AAAAJ"
+    - text: GitHub
+      href: "https://github.com/iceteayue2023"
+    - text: ResearchGate
+      href: "https://www.researchgate.net/profile/Yue-Cheng-43"
+    - text: Email
+      href: "yuecheng@bio.au.dk"
+    - text: Website
+      href: "https://www.au.dk/en/yuecheng@bio.au.dk"
 ---
 
-# Workshop Slides
+# Biography
 
-## Sessions
+I am an ecologist whose research focuses on **the interactions between herbivores and land ecosystem carbon cycling**. I am currently a Postdoctoral Researcher at Aarhus University, based in Aarhus, Denmark. A full list of my publications can be found [**here**](https://www.google.com/search?q=%E9%93%BE%E6%8E%A5%E5%9C%B0%E5%9D%80).
 
-- [Introduction](slides/1_welcome.html)
+## Interests
 
-- [What is a reproducible project?](slides/2_reproducible_research.html)
+-   Earth System Modeling
+-   Dynamic Global Vegetation Models (DGVMs)
+-   Climate Change & Land Use Change
+-   Rewilding & Zoogeochemistry
+-   Soil Carbon Dynamics
 
-- [GitHub without fear](slides/3_github_without_fear.html)
+## Education
 
-- [Quarto reports](slides/4_quarto_reports.html)
+-   **PhD in Ecology**, 2024, Chengdu Institute of Biology, Chinese Academy of Sciences
 
-- [Collaboration](slides/5_collaboration.html)
+-   **Master of Environmental Management**, 2019, University of Tasmania
 
-- [Sharing data & code](slides/6_sharing.html)
-
-![](slides/images/NKV_logo_02.png){fig-align="center"}
+-   **Bachelor of Information Systems**, 2018, University of Tasmania & Shanghai Ocean University
