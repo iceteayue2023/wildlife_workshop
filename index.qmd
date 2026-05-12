@@ -1,0 +1,25 @@
+---
+title: "Open Research for Wildlife & Ecology: Hands-on Workshop"
+format: 
+  html:
+    css: style.css
+editor: visual
+---
+
+# Workshop Slides
+
+## Sessions
+
+- [Introduction](slides/1_welcome.html)
+
+- [What is a reproducible project?](slides/2_reproducible_research.html)
+
+- [GitHub without fear](slides/3_github_without_fear.html)
+
+- [Quarto reports](slides/4_quarto_reports.html)
+
+- [Collaboration](slides/5_collaboration.html)
+
+- [Sharing data & code](slides/6_sharing.html)
+
+![](slides/images/NKV_logo_02.png){fig-align="center"}

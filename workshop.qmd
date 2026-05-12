@@ -1,0 +1,33 @@
+---
+title: "Quarto for Transparent Reporting"
+format: html
+editor: visual
+---
+
+## Introduction
+
+This report summmarises wildlife observations
+
+```{r}
+#install.packages("tidyverse")
+library(tidyverse)
+
+setwd("C:/LPJ/Open_wildlife_workshop-main")
+
+
+wildlife <- read_csv("data_raw/wildlife_data.csv")
+
+
+moose_only <- wildlife %>% 
+  filter(species == "Moose")
+
+```
+
+You can add options to executable code like this
+
+```{r}
+#| echo: false
+2 * 2
+```
+
+The `echo: false` option disables the printing of code (only output is displayed).
