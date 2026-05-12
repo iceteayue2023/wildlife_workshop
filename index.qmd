@@ -1,6 +1,6 @@
 ---
 title: "Dr yue Cheng"
-image: images/ProfilePic.png
+image: images/Photo.png
 about:
   template: trestles
   links:
